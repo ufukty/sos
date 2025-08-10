@@ -6,7 +6,7 @@ import matplotlib.ticker as mtick
 
 dataset = {}
 
-with open(f"visualize/delta/data.json") as input:
+with open(f"language-trends/visualize/delta/data.json") as input:
     dataset = json.load(input)
 
 fig, ax = plt.subplots(1, 1, figsize=(8, 6), layout='constrained')
@@ -102,7 +102,7 @@ fig.suptitle("Δ(Languages I want to work next year / total picks for year)", ha
 plt.ylabel('Difference with previous year')
 plt.xlabel('Survey years')
 plt.savefig(
-    fname="visualize/delta/output-want.png",
+    fname="language-trends/visualize/delta/output-want.png",
     dpi=300,
     format=None,
     metadata=None,

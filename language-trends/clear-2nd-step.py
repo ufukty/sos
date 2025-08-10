@@ -28,7 +28,7 @@ def addToSeries(year: int, data: dict):
 
 
 def readCleanFile(year: int):
-    with open(f"product/clean-1/{year}.json") as input:
+    with open(f"language-trends/product/clean-1/{year}.json") as input:
         data = json.load(input)
         addToSeries(year, data)
 
@@ -48,6 +48,6 @@ for year in range(2017, 2023):
 
 clearMissingYearSeries()
 
-os.makedirs("product/clean-2", 0o700, True)
-with open(f"product/clean-2/raw.json", "w") as outputFile:
+os.makedirs("language-trends/product/clean-2", 0o700, True)
+with open(f"language-trends/product/clean-2/raw.json", "w") as outputFile:
     json.dump(output, outputFile)

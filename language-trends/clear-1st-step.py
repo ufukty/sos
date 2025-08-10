@@ -2,7 +2,7 @@ import csv
 import json
 import os
 
-os.makedirs("product/clean-1", 0o711, True)
+os.makedirs("language-trends/product/clean-1", 0o711, True)
 
 columnIndexes = {
     "have": {
@@ -87,7 +87,7 @@ def clearNewFormatInputFile(year: int):
                 dataset[key][translate[lang]] = picks
                 dataset[key].pop(lang)
     
-    with open(f"product/clean-1/{year}.json", "w") as output:
+    with open(f"language-trends/product/clean-1/{year}.json", "w") as output:
         json.dump(dataset, output)
 
 
